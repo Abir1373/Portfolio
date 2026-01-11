@@ -1,0 +1,4 @@
+[
+  { "id": "item1", "img_src": "../src/assets/bank/bank1.png" },
+  { "id": "item2", "img_src": "../src/assets/bank/bank2.png" }
+]
