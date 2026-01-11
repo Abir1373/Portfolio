@@ -143,7 +143,7 @@ const ProjectShowcase = () => {
             <Link to="https://portfolio-825c6.web.app/">
               <button className="btn btn-soft btn-secondary">Website</button>
             </Link>
-            <Link to="https://github.com/Abir1373/zap-shift-client">
+            <Link to="https://github.com/Abir1373/Portfolio">
               <button className="btn btn-soft btn-secondary">
                 Client Side Code
               </button>
